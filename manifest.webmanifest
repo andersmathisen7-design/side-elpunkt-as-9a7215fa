@@ -1,0 +1,25 @@
+{
+  "name": "Elpunkt AS",
+  "short_name": "Elpunkt AS",
+  "description": "Elpunkt AS gjør elektrisk installasjonsarbeid i Kristiansand. Send oss en e-post og fortell hva som skal gjøres og hvor.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b4f8a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
